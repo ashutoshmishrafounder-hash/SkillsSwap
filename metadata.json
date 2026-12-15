@@ -1,0 +1,6 @@
+{
+  "name": "SkillSwap – Peer Skill Exchange & Time-Credit Platform",
+  "description": "Peer-to-peer skill exchange and time-credit platform with local persistence, derived ledger balances, and live scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
